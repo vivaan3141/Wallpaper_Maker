@@ -1,0 +1,8 @@
+{
+  "description": "A website for making wallpapers using AI generation and customizable templates.",
+  "entry": "client/dist/index.html",
+  "name": "Wallpaper Maker",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "wallpaper-maker"
+}
